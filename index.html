@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savory · fine dining</title>
+  <!-- Font Awesome (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <div class="container">
+
+    <!-- header -->
+    <header class="navbar">
+      <div class="logo-area">
+        <div class="logo-icon"><i class="fas fa-utensils"></i></div>
+        <div class="restaurant-name">Savory<span>.</span></div>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#" class="book-btn"><i class="fas fa-calendar-check"></i> Book a Table</a></li>
+      </ul>
+    </header>
+
+    <!-- hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Experience the <span>Taste</span> of Excellence</h1>
+        <p>Refined dining with seasonal ingredients, crafted by our passionate chefs.</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn">Order Now</a>
+          <a href="#" class="btn btn-outline" style="background:transparent; border-color:var(--gold); color:var(--gold);">View Menu</a>
+          <a href="#" class="btn btn-dark">Book a Table</a>
+        </div>
+      </div>
+      <div class="hero-image"></div>
+    </section>
+
+    <!-- featured categories -->
+    <h2 class="section-title">Explore <span>Categories</span></h2>
+    <div class="categories-grid">
+      <div class="cat-card"><i class="fas fa-pizza-slice"></i> Pizza</div>
+      <div class="cat-card"><i class="fas fa-hamburger"></i> Burgers</div>
+      <div class="cat-card"><i class="fas fa-utensils"></i> Pasta</div>
+      <div class="cat-card"><i class="fas fa-fire"></i> BBQ</div>
+      <div class="cat-card"><i class="fas fa-drumstick-bite"></i> Chinese</div>
+      <div class="cat-card"><i class="fas fa-fish"></i> Seafood</div>
+      <div class="cat-card"><i class="fas fa-bread"></i> Sandwiches</div>
+      <div class="cat-card"><i class="fas fa-leaf"></i> Salads</div>
+      <div class="cat-card"><i class="fas fa-cake"></i> Desserts</div>
+      <div class="cat-card"><i class="fas fa-birthday-cake"></i> Cakes</div>
+      <div class="cat-card"><i class="fas fa-mug-hot"></i> Coffee</div>
+      <div class="cat-card"><i class="fas fa-glass-whiskey"></i> Juices</div>
+    </div>
+    <div class="view-all-wrap"><a href="#" class="btn btn-outline">View All Categories</a></div>
+
+    <!-- menu section -->
+    <h2 id="menu" class="section-title">Our <span>Menu</span></h2>
+    <div class="menu-grid">
+      <div class="food-card"><div class="food-img"><i class="fas fa-pizza-slice"></i></div><div class="food-name">Margherita</div><div class="food-desc">Tomato, mozzarella, basil</div><div class="food-meta"><span class="price">$18</span><span class="rating">★★★★★</span></div><div class="card-actions"><a href="#" class="btn">Order Now</a><a href="#" class="btn btn-outline">Details</a></div></div>
+      <div class="food-card"><div class="food-img"><i class="fas fa-hamburger"></i></div><div class="food-name">Classic Burger</div><div class="food-desc">Beef, cheddar, caramelized onion</div><div class="food-meta"><span class="price">$22</span><span class="rating">★★★★☆</span></div><div class="card-actions"><a href="#" class="btn">Order Now</a><a href="#" class="btn btn-outline">Details</a></div></div>
+      <div class="food-card"><div class="food-img"><i class="fas fa-utensils"></i></div><div class="food-name">Truffle Pasta</div><div class="food-desc">Creamy truffle, parmesan</div><div class="food-meta"><span class="price">$28</span><span class="rating">★★★★★</span></div><div class="card-actions"><a href="#" class="btn">Order Now</a><a href="#" class="btn btn-outline">Details</a></div></div>
+      <div class="food-card"><div class="food-img"><i class="fas fa-fire"></i></div><div class="food-name">BBQ Ribs</div><div class="food-desc">Slow-cooked, smoky glaze</div><div class="food-meta"><span class="price">$32</span><span class="rating">★★★★★</span></div><div class="card-actions"><a href="#" class="btn">Order Now</a><a href="#" class="btn btn-outline">Details</a></div></div>
+      <div class="food-card"><div class="food-img"><i class="fas fa-drumstick-bite"></i></div><div class="food-name">Grilled Chicken</div><div class="food-desc">Herb-marinated, lemon</div><div class="food-meta"><span class="price">$24</span><span class="rating">★★★★☆</span></div><div class="card-actions"><a href="#" class="btn">Order Now</a><a href="#" class="btn btn-outline">Details</a></div></div>
+      <div class="food-card"><div class="food-img"><i class="fas fa-fish"></i></div><div class="food-name">Salmon Fillet</div><div class="food-desc">Pan-seared, dill sauce</div><div class="food-meta"><span class="price">$34</span><span class="rating">★★★★★</span></div><div class="card-actions"><a href="#" class="btn">Order Now</a><a href="#" class="btn btn-outline">Details</a></div></div>
+    </div>
+    <div class="view-full-wrap"><a href="#" class="btn">View Full Menu</a></div>
+
+    <!-- popular dishes -->
+    <h2 class="section-title">Popular <span>Dishes</span></h2>
+    <div class="popular-grid">
+      <div class="pop-card"><span class="pop-badge">Best Seller</span><i class="fas fa-pizza-slice"></i><h4>Pepperoni</h4><p>$20</p></div>
+      <div class="pop-card"><span class="pop-badge" style="background:#d97c3a;">Chef's Special</span><i class="fas fa-utensils"></i><h4>Lobster Pasta</h4><p>$42</p></div>
+      <div class="pop-card"><span class="pop-badge" style="background:#c0392b;color:white;">Hot</span><i class="fas fa-fire"></i><h4>Spicy Wings</h4><p>$18</p></div>
+      <div class="pop-card"><span class="pop-badge">Best Seller</span><i class="fas fa-hamburger"></i><h4>Double Cheese</h4><p>$24</p></div>
+      <div class="pop-card"><span class="pop-badge" style="background:#d97c3a;">Chef's Special</span><i class="fas fa-fish"></i><h4>Grilled Octopus</h4><p>$38</p></div>
+      <div class="pop-card"><span class="pop-badge" style="background:#c0392b;color:white;">Hot</span><i class="fas fa-mug-hot"></i><h4>Espresso</h4><p>$6</p></div>
+    </div>
+    <div class="explore-wrap"><a href="#" class="btn btn-outline">Explore More</a></div>
+
+    <!-- about + gallery -->
+    <div id="about" class="about-grid">
+      <div class="about-text">
+        <h2 class="section-title" style="font-size:2.2rem;">About <span>Savory</span></h2>
+        <p>Since 2005, we have been crafting memorable dining experiences with a passion for fresh, seasonal ingredients.</p>
+        <ul>
+          <li>🌿 Fresh ingredients</li>
+          <li>👨‍🍳 Professional chefs</li>
+          <li>🧼 Hygienic kitchen</li>
+          <li>🚀 Fast delivery</li>
+          <li>⭐ Customer satisfaction</li>
+        </ul>
+        <a href="#" class="btn">Read More</a>
+      </div>
+      <div>
+        <h3 class="section-title" style="font-size:1.6rem;">Gallery</h3>
+        <div class="gallery-grid">
+          <div class="gallery-item"><i class="fas fa-utensils"></i></div>
+          <div class="gallery-item"><i class="fas fa-wine-glass-alt"></i></div>
+          <div class="gallery-item"><i class="fas fa-pizza-slice"></i></div>
+          <div class="gallery-item"><i class="fas fa-fish"></i></div>
+          <div class="gallery-item"><i class="fas fa-cocktail"></i></div>
+          <div class="gallery-item"><i class="fas fa-bread"></i></div>
+          <div class="gallery-item"><i class="fas fa-cheese"></i></div>
+          <div class="gallery-item"><i class="fas fa-mug-hot"></i></div>
+        </div>
+        <a href="#" class="btn btn-outline">View Gallery</a>
+      </div>
+    </div>
+
+    <!-- reviews -->
+    <h2 class="section-title">Customer <span>Reviews</span></h2>
+    <div class="reviews-grid">
+      <div class="review-card"><div class="review-header"><div class="review-avatar"><i class="fas fa-user-circle"></i></div><div><h4>Emily R.</h4><div class="review-stars">★★★★★</div></div></div><p>"Absolutely divine! The truffle pasta is unforgettable."</p></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar"><i class="fas fa-user-circle"></i></div><div><h4>James K.</h4><div class="review-stars">★★★★★</div></div></div><p>"Perfect ambiance and the service is top-notch. Highly recommend."</p></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar"><i class="fas fa-user-circle"></i></div><div><h4>Sophia L.</h4><div class="review-stars">★★★★★</div></div></div><p>"Best seafood in town. The salmon fillet was cooked to perfection."</p></div>
+    </div>
+    <div style="text-align:center; margin-bottom:30px;"><a href="#" class="btn btn-outline">See More Reviews</a></div>
+
+    <!-- contact -->
+    <div id="contact" class="contact-wrap">
+      <div class="contact-info">
+        <h2 style="color:var(--gold); font-weight:300; font-size:2rem;">Contact</h2>
+        <p><i class="fas fa-map-pin"></i> 123 Gourmet Street, New York</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (555) 478-9900</p>
+        <p><i class="fas fa-envelope"></i> hello@savory.rest</p>
+        <p><i class="fas fa-clock"></i> Mon–Sat: 11:00 – 23:00</p>
+      </div>
+      <div class="contact-form">
+        <input type="text" placeholder="Your name" />
+        <input type="email" placeholder="Email" />
+        <textarea placeholder="Message"></textarea>
+        <a href="#" class="btn" style="width:100%; text-align:center;">Send Message</a>
+      </div>
+    </div>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div><h4>Quick Links</h4><ul><li><a href="#">Home</a></li><li><a href="#">About</a></li><li><a href="#">Gallery</a></li></ul></div>
+        <div><h4>Menu</h4><ul><li><a href="#">Pizza</a></li><li><a href="#">Burgers</a></li><li><a href="#">Pasta</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li>+1 (555) 478-9900</li><li>hello@savory.rest</li></ul></div>
+        <div><h4>Follow</h4><div class="social-icons"><i class="fab fa-instagram"></i><i class="fab fa-facebook"></i><i class="fab fa-twitter"></i><i class="fab fa-youtube"></i></div></div>
+      </div>
+      <div class="footer-bottom">© 2026 Savory · fine dining. All rights reserved.</div>
+    </footer>
+
+  </div> <!-- container -->
+</body>
+</html>
